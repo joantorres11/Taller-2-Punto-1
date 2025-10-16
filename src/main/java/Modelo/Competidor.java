@@ -102,7 +102,7 @@ public class Competidor {
         return "Competidor: " + this.nombre + "\nPais: " + pais + "\nRanking mundial: " + rankingMundial + "\nPuntos: " + puntos;
     }
     
-    @override
+    @Override
     public String toString(){
         return "Base de datos del competidor: " + "\nNombre: " + nombre + "\nEdad: " + edad+ "\nRanking mundial: " + rankingMundial + "\nPuntos: " + puntos;
     }
