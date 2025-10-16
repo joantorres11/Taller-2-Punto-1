@@ -24,6 +24,29 @@ public class CiclistaPista extends Competidor{
         this.especialidadPista = especialidadPista;
     }
     
+    public void actualizarRanking(int puntosObtenidos, boolean esMedallista){
+     int bonificacion = esMedallista ? 50 : 0;
+     super.actualizarRanking(puntosObtenidos + bonificacion);
+    }
+    
+    public String actualizarRanking(int[] puntosEtapa){
+        int totalPuntos = 0;
+        
+        for(int puntos : puntosEtapa){
+            if(puntos > 0 ){
+                totalPuntos += puntos;
+            }
+        }
+        
+        super.actualizarRanking(totalPuntos);
+        
+        return "Ranking de: " + getNombre() + "\nactualizacion despues de: " + puntosEtapa.length + " etapas.\nPuntos acumulados: " +         getPuntos();
+    }
+    
+     @Override
+    public String toString() {
+        return super.toString() + "\nTipo: Ciclista de Pista\nEspecialidad: " + especialidadPista;
+    }
     
     
 }

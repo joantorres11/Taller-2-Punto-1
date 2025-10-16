@@ -104,7 +104,7 @@ public class Competidor {
     
     @Override
     public String toString(){
-        return "Base de datos del competidor: " + "\nNombre: " + nombre + "\nEdad: " + edad+ "\nRanking mundial: " + rankingMundial + "\nPuntos: " + puntos;
+        return "Base de datos del competidor: " + "\nNombre: " + nombre + "\nEdad: " + edad+ "\nRanking mundial: " + rankingMundial          + "\nPuntos: " + puntos;
     }
     
     
