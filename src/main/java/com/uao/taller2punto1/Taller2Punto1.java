@@ -31,8 +31,6 @@ public class Taller2Punto1 {
         for (Competidor c : listaCompetidores) {
             System.out.println(c.toString()); 
         }
-
-        System.out.println("\n--- Demostración de Sobrecarga ---");
         
         System.out.println("Ranking inicial de " + cp1.getNombre() + ": " + cp1.getRankingMundial()); 
         cp1.actualizarRanking(50); 
@@ -49,7 +47,6 @@ public class Taller2Punto1 {
         System.out.println("Ranking final de " + cp2.getNombre() + ": " + cp2.getRankingMundial()); 
 
 
-        // ----Lógica de Competencia----
         
         Equipo eqColombia = new Equipo("Colombia", "COL");
         eqColombia.agregarCompetidor(cp1);
