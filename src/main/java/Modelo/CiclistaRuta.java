@@ -11,7 +11,7 @@ package Modelo;
 public class CiclistaRuta extends Competidor {
     private String tipoRuta;
 
-    public CiclistaRuta(String tipoRuta, String nombre, int edad, String pais, int rankingMundial, double estatura, double peso, int      puntos) {
+    public CiclistaRuta(String nombre, int edad, String pais, int rankingMundial, double estatura, double peso,String tipoRuta, int puntos) {
         super(nombre, edad, pais, rankingMundial, estatura, peso, puntos);
         this.tipoRuta = tipoRuta;
     }
